@@ -14,9 +14,9 @@ int main()
         HttpServer server(3333);
 
         // Archivos UI
-        server.serve_static("/", "public/index.html", "text/html");
-        server.serve_static("/style.css", "public/style.css", "text/css");
-        server.serve_static("/script.js", "public/script.js", "application/javascript");
+        server.serve_static("/", "www/index.html", "text/html");
+        server.serve_static("/style.css", "www/style.css", "text/css");
+        server.serve_static("/script.js", "www/script.js", "application/javascript");
 
         /// ==========================================
         /// DEMOSTRACIÓN DE VERBOS HTTP (CRUD)
